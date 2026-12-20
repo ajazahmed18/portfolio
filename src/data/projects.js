@@ -2,17 +2,6 @@ const GITHUB = "https://github.com/ajazahmed18";
 
 const projects = [
   {
-    title: "Kisan Setu",
-    tag: "full stack",
-    category: "fullstack",
-    year: "2026",
-    desc: "A full stack web platform that bridges farmers and buyers, with user accounts, listings and a REST API backed by a database.",
-    stack: ["React", "Node.js", "Express", "MongoDB"],
-    icon: "K",
-    live: "#",
-    code: GITHUB
-  },
-  {
     title: "TransferX",
     tag: "full stack",
     category: "fullstack",
@@ -25,15 +14,16 @@ const projects = [
     code: GITHUB
   },
   {
-    title: "Resume Builder",
-    tag: "web app",
+    title: "Vingo Food Delivery App",
+    tag: "food delivery",
     category: "web",
     year: "2026",
-    desc: "A professional resume builder with live preview, profile photo upload, dynamic sections and PDF download functionality.",
-    stack: ["HTML", "CSS", "JavaScript", "html2pdf"],
-    icon: "CV",
-    live: "#",
-    code: GITHUB
+    desc: "A food delivery app with restaurant discovery, live order tracking, delivery OTP verification, Google sign-in, and Razorpay checkout.",
+    features: ["Google Sign-In", "Live tracking", "Delivery OTP", "Razorpay checkout"],
+    icon: "V",
+    image: "/images/vingo-preview.svg",
+    live: "https://vingo-food.vercel.app/",
+    code: "https://github.com/ajazahmed18/Vingov"
   }
 ];
 

@@ -36,7 +36,7 @@ function ProjectRow({ project, index, isOpen, onToggle }) {
             <p className="ledger-row__desc">{project.desc}</p>
 
             <div className="ledger-row__meta">
-              {project.stack.map(skill => <span className="chip" key={skill}>{skill}</span>)}
+              {(project.stack || project.features || []).map(item => <span className="chip" key={item}>{item}</span>)}
             </div>
 
             <div className="ledger-row__links">
@@ -83,7 +83,7 @@ export default function Projects() {
         <p className="eyebrow">Selected Work</p>
         <h2>My Projects</h2>
         <p className="section-head__desc">
-          Full stack and frontend projects I have built while learning to ship complete applications.
+          Full stack and web projects I have built while learning to ship complete applications.
           Click any project to see its details.
         </p>
       </div>

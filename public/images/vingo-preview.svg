@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" fill="none">
+  <defs>
+    <linearGradient id="page" x1="0" y1="0" x2="1600" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF9F5"/><stop offset="1" stop-color="#FFF2EA"/>
+    </linearGradient>
+    <linearGradient id="soft" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#FFFDFC"/><stop offset="1" stop-color="#FFF8F3"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%">
+      <feDropShadow dx="0" dy="20" stdDeviation="22" flood-color="#5D3328" flood-opacity=".16"/>
+    </filter>
+    <filter id="smallShadow" x="-30%" y="-30%" width="160%" height="180%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#50372F" flood-opacity=".12"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#page)"/>
+  <circle cx="1280" cy="474" r="430" fill="#F9D6C9" opacity=".64"/>
+
+  <text x="80" y="104" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="800" letter-spacing="-2" fill="#E9563D">Vingo</text>
+  <rect x="230" y="54" width="204" height="54" rx="27" fill="#202A38"/>
+  <text x="255" y="89" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#FFF">Project showcase</text>
+
+  <text x="80" y="255" font-family="Arial, Helvetica, sans-serif" font-size="104" font-weight="800" letter-spacing="-7" fill="#202A38">Order.</text>
+  <text x="80" y="365" font-family="Arial, Helvetica, sans-serif" font-size="104" font-weight="800" letter-spacing="-7" fill="#202A38">Track.</text>
+  <text x="80" y="475" font-family="Arial, Helvetica, sans-serif" font-size="104" font-weight="800" letter-spacing="-7" fill="#E9563D">Delivered.</text>
+  <text x="82" y="555" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="500" fill="#59616D">A food delivery app with live order</text>
+  <text x="82" y="595" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="500" fill="#59616D">tracking, delivery OTP and Razorpay</text>
+  <text x="82" y="635" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="500" fill="#59616D">checkout.</text>
+
+  <g font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#202A38">
+    <rect x="80" y="700" width="194" height="54" rx="27" fill="#FFF" stroke="#F1D7CC" stroke-width="2"/>
+    <text x="105" y="735">Google Sign-In</text>
+    <rect x="288" y="700" width="181" height="54" rx="27" fill="#FFF" stroke="#F1D7CC" stroke-width="2"/>
+    <text x="315" y="735">Live tracking</text>
+    <rect x="483" y="700" width="166" height="54" rx="27" fill="#FFF" stroke="#F1D7CC" stroke-width="2"/>
+    <text x="508" y="735">Delivery OTP</text>
+    <rect x="80" y="770" width="146" height="54" rx="27" fill="#FFF" stroke="#F1D7CC" stroke-width="2"/>
+    <text x="108" y="805">Razorpay</text>
+  </g>
+
+  <g transform="rotate(2 1214 278)" filter="url(#shadow)">
+    <rect x="810" y="68" width="700" height="385" rx="25" fill="url(#soft)" stroke="#F1D6CA" stroke-width="2"/>
+    <rect x="1015" y="77" width="390" height="49" rx="10" fill="#FFF" filter="url(#smallShadow)"/>
+    <text x="833" y="111" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="800" fill="#E9563D">Vingo</text>
+    <circle cx="1043" cy="101" r="8" fill="#E9563D"/>
+    <text x="1061" y="107" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#657080">Hyderabad</text>
+    <path d="M1138 87v27" stroke="#E8E3DF" stroke-width="2"/>
+    <circle cx="1164" cy="101" r="6" stroke="#E9563D" stroke-width="2"/>
+    <path d="m1169 106 6 6" stroke="#E9563D" stroke-width="2"/>
+    <text x="1185" y="106" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#9A9DA2">Search delicious food...</text>
+    <text x="1438" y="106" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#36404E">▣</text>
+    <rect x="1463" y="87" width="69" height="28" rx="14" fill="#FFF0EA"/>
+    <text x="1474" y="106" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#E9563D">My Orders</text>
+
+    <text x="858" y="184" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="800" fill="#202A38">Delicious food, delivered.</text>
+    <text x="858" y="207" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#7A8089">Discover restaurants and your favourite meals.</text>
+    <circle cx="865" cy="230" r="5" fill="#E9563D"/>
+    <text x="878" y="235" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#E9563D">Hyderabad</text>
+    <rect x="855" y="252" width="610" height="38" rx="12" fill="#FFF" stroke="#EFE5DE"/>
+    <circle cx="875" cy="271" r="5" stroke="#E9563D" stroke-width="2"/>
+    <text x="892" y="276" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#999">Search restaurants or food...</text>
+    <text x="855" y="319" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#202A38">Explore Categories</text>
+    <g font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="600">
+      <rect x="855" y="331" width="48" height="27" rx="14" fill="#E9563D"/><text x="871" y="349" fill="#FFF">All</text>
+      <rect x="910" y="331" width="78" height="27" rx="14" fill="#FFF"/><text x="923" y="349" fill="#59616D">Snacks</text>
+      <rect x="996" y="331" width="96" height="27" rx="14" fill="#FFF"/><text x="1008" y="349" fill="#59616D">Main Course</text>
+      <rect x="1100" y="331" width="78" height="27" rx="14" fill="#FFF"/><text x="1113" y="349" fill="#59616D">Desserts</text>
+      <rect x="1186" y="331" width="61" height="27" rx="14" fill="#FFF"/><text x="1200" y="349" fill="#59616D">Pizza</text>
+      <rect x="1255" y="331" width="76" height="27" rx="14" fill="#FFF"/><text x="1268" y="349" fill="#59616D">Burgers</text>
+      <rect x="1339" y="331" width="105" height="27" rx="14" fill="#FFF"/><text x="1350" y="349" fill="#59616D">South Indian</text>
+    </g>
+    <text x="855" y="390" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#202A38">Restaurants near you</text>
+    <rect x="855" y="402" width="610" height="32" rx="12" fill="#FFF"/>
+  </g>
+
+  <g transform="rotate(-2 1060 600)" filter="url(#shadow)">
+    <rect x="738" y="389" width="612" height="359" rx="24" fill="#FFF" stroke="#F2D9CE" stroke-width="2"/>
+    <text x="760" y="425" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#202A38">mehfil</text>
+    <text x="760" y="445" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#7C838D">Order #74EBF4BC4E</text>
+    <rect x="1272" y="407" width="57" height="28" rx="14" fill="#FFF5C5"/>
+    <text x="1283" y="426" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#8B761A">Pending</text>
+    <circle cx="787" cy="493" r="23" fill="#F5D9C4"/>
+    <ellipse cx="787" cy="494" rx="17" ry="11" fill="#8C4930"/>
+    <circle cx="780" cy="490" r="5" fill="#D49C4E"/><circle cx="794" cy="497" r="6" fill="#E5B75D"/>
+    <text x="821" y="491" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#202A38">biryani</text>
+    <text x="821" y="510" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#68717D">Quantity: 1</text>
+    <rect x="758" y="534" width="570" height="82" rx="14" fill="#FFFDFC" stroke="#F1E7DF"/>
+    <text x="776" y="559" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#202A38">Order Tracking</text>
+    <path d="M794 587h477" stroke="#E9E8E6" stroke-width="4" stroke-linecap="round"/>
+    <path d="M794 587h116" stroke="#56B878" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="794" cy="587" r="10" fill="#56B878"/><circle cx="910" cy="587" r="10" fill="#D8DCE0"/><circle cx="1030" cy="587" r="10" fill="#D8DCE0"/><circle cx="1150" cy="587" r="10" fill="#D8DCE0"/>
+    <path d="m790 587 3 3 5-6" stroke="#FFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <g font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#818892"><text x="777" y="610">Pending</text><text x="889" y="610">Confirmed</text><text x="1010" y="610">Preparing</text><text x="1134" y="610">Out for delivery</text></g>
+    <rect x="758" y="630" width="570" height="95" rx="14" fill="#FFF9EF" stroke="#F1E4D1"/>
+    <path d="M775 649 783 644l8 5v8c0 7-5 11-8 13-3-2-8-6-8-13z" fill="#E9563D"/>
+    <text x="800" y="657" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#202A38">Delivery Verification OTP</text>
+    <text x="775" y="679" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#68717D">Share this OTP with your delivery partner when your order arrives.</text>
+    <rect x="985" y="683" width="157" height="32" rx="7" fill="#FFF" stroke="#E9563D" stroke-width="2" stroke-dasharray="4 3"/>
+    <text x="1002" y="706" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="800" letter-spacing="5" fill="#E9563D">975010</text>
+  </g>
+
+  <g transform="rotate(1 1350 672)" filter="url(#shadow)">
+    <rect x="1168" y="492" width="390" height="313" rx="23" fill="#FFF" stroke="#F2D9CE" stroke-width="2"/>
+    <text x="1290" y="520" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#59616D">Payment Options</text>
+    <path d="M1168 535h390" stroke="#F0E6E0"/>
+    <rect x="1169" y="536" width="146" height="268" fill="#FFF0ED"/>
+    <g font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#202A38">
+      <text x="1186" y="566">UPI</text><text x="1186" y="608">Cards</text><text x="1186" y="650">Netbanking</text><text x="1186" y="692">Wallet</text><text x="1186" y="734">Pay Later</text>
+    </g>
+    <text x="1331" y="570" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#59616D">Add a new card</text>
+    <rect x="1331" y="584" width="201" height="31" rx="5" fill="#FFF" stroke="#E9E4E0"/>
+    <text x="1341" y="604" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#A0A4AA">Card Number</text>
+    <rect x="1331" y="621" width="110" height="30" rx="5" fill="#FFF" stroke="#E9E4E0"/>
+    <rect x="1441" y="621" width="91" height="30" rx="5" fill="#FFF" stroke="#E9E4E0"/>
+    <text x="1341" y="640" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#A0A4AA">MM / YY</text>
+    <text x="1452" y="640" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#A0A4AA">CVV</text>
+    <rect x="1331" y="664" width="10" height="10" rx="2" fill="#FFF" stroke="#A8A8A8"/>
+    <text x="1347" y="673" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#68717D">Save this card as per RBI guidelines</text>
+    <rect x="1331" y="691" width="201" height="29" rx="6" fill="#1D1110"/>
+    <text x="1412" y="710" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#FFF">Continue</text>
+  </g>
+</svg>
