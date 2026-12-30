@@ -11,12 +11,14 @@ function pad(number) {
   return String(number).padStart(2, "0");
 }
 
-function ProjectLink({ url, label }) {
+function ProjectLink({ url, label, className = "" }) {
+  const linkClass = `project-link ${className}`.trim();
+
   if (!url || url === "#") {
-    return <span className="project-link project-link--disabled">{label} — coming soon</span>;
+    return <span className={`${linkClass} project-link--disabled`}>{label} — coming soon</span>;
   }
 
-  return <a href={url} target="_blank" rel="noopener">{label} ↗</a>;
+  return <a className={linkClass} href={url} target="_blank" rel="noopener">{label} ↗</a>;
 }
 
 function ProjectRow({ project, index, isOpen, onToggle }) {
@@ -30,6 +32,10 @@ function ProjectRow({ project, index, isOpen, onToggle }) {
         <span className="ledger-row__chevron">+</span>
       </button>
 
+      <div className="ledger-row__mobile-action">
+        {project.live && project.live !== "#" && <ProjectLink url={project.live} label="View live" className="project-link--live" />}
+      </div>
+
       <div className="ledger-row__body">
         <div className="ledger-row__body-inner">
           <div>
@@ -40,7 +46,7 @@ function ProjectRow({ project, index, isOpen, onToggle }) {
             </div>
 
             <div className="ledger-row__links">
-              <ProjectLink url={project.live} label="View live" />
+              <ProjectLink url={project.live} label="View live" className="project-link--live" />
               <ProjectLink url={project.code} label="Source code" />
             </div>
           </div>

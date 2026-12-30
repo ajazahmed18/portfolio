@@ -10,8 +10,8 @@ const projects = [
     stack: ["React", "Node.js", "Express", "MongoDB"],
     icon: "TX",
     image: "/images/transfer-x-preview.png",
-    live: "https://transfer-x-tud8.onrender.com/",
-    code: GITHUB
+    live: "https://transferx-frontend.vercel.app/",
+    code: "https://github.com/ajazahmed18/Transfer--x"
   },
   {
     title: "Vingo Food Delivery App",
@@ -23,7 +23,7 @@ const projects = [
     icon: "V",
     image: "/images/vingo-preview.svg",
     live: "https://vingo-food.vercel.app/",
-    code: "https://github.com/ajazahmed18/Vingov"
+    code: "https://github.com/ajazahmed18/Vingo"
   }
 ];
 
